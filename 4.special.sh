@@ -1,6 +1,4 @@
 echo "enter username"
-read username
+read -s username
 echo "enter password"
-read password
-echo $ -s username
-echo $ -s password
+read -s password
